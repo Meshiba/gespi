@@ -1,0 +1,11 @@
+vllm
+torch
+torchvision
+torchaudio
+transformers
+datasets
+ipykernel
+ipython
+math-verify==0.5.2
+latex2sympy2_extended
+matplotlib

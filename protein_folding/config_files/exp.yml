@@ -1,0 +1,19 @@
+data_params:
+  dataset: 'CASP14_uniref_env'
+  data_dir: './data/protein_info/casp14/proteins.json'
+  msa_dir: './data/protein_info/msa/proteins.json'
+
+run_params:
+  # run parameters
+  alpha: [0.05, 0.1, 0.15]
+  seed: 42
+  n_seeds: 10
+
+  # methods to run and compare
+  methods: ['CRC', 'CRC (synth)', 'GESPI']
+
+  n_cal: 10
+  n_cal_synt: 1000
+
+  # GESPI parameters
+  epsilon: 0.05
