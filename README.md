@@ -24,4 +24,8 @@ The code is organized into five applications, each located in its own subdirecto
 
 Each application folder includes its own `README.md` file with detailed instructions on how to set up the environment, run the code, and reproduce the experiments reported in the paper.
 
+For the image classification experiments with conformal prediction, we follow the experimental setup of the SPI framework (https://github.com/Meshiba/spi). 
+In this case, we build on their implementation and add GESPI on top of it; consequently, these experiments are not included directly in this repository. 
+Please refer to the SPI repository for the underlying experimental details.
+
 ---
