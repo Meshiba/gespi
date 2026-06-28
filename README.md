@@ -12,7 +12,7 @@ GESPI always controls the error, and improves performance when synthetic data is
 ---
 
 ## Overview
-This repository contains the code for **Statistical Inference Leveraging Synthetic Data with Distribution-Free Guarantees**.
+This repository contains the code for **General Synthetic-Powered Inference**.
 
 The code is organized into five applications, each located in its own subdirectory:
 
